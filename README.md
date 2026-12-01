@@ -4,6 +4,8 @@ Final project - Data Analysis Diploma (SIS).
 An end-to-end Power BI analysis of 100,000+ real marketplace orders from Olist,
 Brazil's largest department-store marketplace (2016-2018).
 
+![Dashboard page 1](Screenshot%202026-11-30%20180953.png)
+
 ## Dataset
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle)
@@ -49,7 +51,8 @@ powerquery/      one .pq script per table (paste into Advanced Editor)
 dax/             measures.dax - all measures with expected values
 dashboard/       DASHBOARD_SPEC.md - page-by-page build spec
 docs/            BUILD_GUIDE.md - step-by-step rebuild instructions
-images/          dashboard screenshots
+Olist_Dashboard.pbix  the Power BI report file
+Screenshot *.png      dashboard screenshots (repo root)
 ```
 
 ## Reproduce
